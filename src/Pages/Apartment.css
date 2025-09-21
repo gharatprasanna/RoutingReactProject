@@ -1,0 +1,28 @@
+.Apartment{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:"100%";
+    
+}
+.Worker{
+    box-shadow: 20px 20px #FF3414;
+ 
+}
+.Get{
+    border: 2px solid #FF3414;
+    color: #FF3414;
+    padding: 10px 25px;
+    background-color: #fff  ;
+}
+.Get:hover{
+    background-color: #FF3414;
+    color: #fff;
+}
+
+@media (min-width:768px) {
+    .Apartment{
+        padding: 150px;
+    }
+    
+}

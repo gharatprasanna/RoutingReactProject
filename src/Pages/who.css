@@ -1,0 +1,18 @@
+.who{
+    width: 100%;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.row {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.who {
+  width: 100%;
+  overflow-x: hidden;
+}

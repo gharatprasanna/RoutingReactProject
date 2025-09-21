@@ -1,0 +1,65 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style-type: none;
+}
+body{
+    background-color: #ffffff;
+}
+html{
+    font-size: 16px;
+}
+.hero{
+ padding: 10px;
+    width:100%
+}
+.search_btn  {
+    width: 35px;
+    height: 35px;
+    background: #FF3414;
+   
+    border-radius: 50%;
+    font-size: 15px;
+    text-align: center;
+    line-height: 35px;
+   
+}
+.fa-solid {
+    color: #fff;
+}
+.Line{
+    
+    padding: 20px;
+    border-bottom:1px solid gray ;
+}
+.fa-envelope{
+     color: #FF3414;
+    height: 30px;
+    width: 30px;
+}
+
+.com{
+    text-decoration: none;
+    color:gray;
+    
+}
+.fa-phone{
+    color: #FF3414;
+    height: 30px;
+    width: 30px;
+}
+.Get{
+    border: 2px solid #FF3414;
+    color: #FF3414;
+    padding: 10px 25px;
+    background-color: #fff  ;
+}
+.Get:hover{
+    background-color: #FF3414;
+    color: #fff;
+}

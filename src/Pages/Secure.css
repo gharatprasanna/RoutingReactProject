@@ -1,0 +1,34 @@
+*{
+     font-family: "Poppins", sans-serif;
+}
+.Safe{
+    background-image: linear-gradient(#001d38b0 100%),url(/images/contact_bg.png);
+   
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 500px;
+    display: flex;
+  
+    align-items: center;
+    justify-content: center;
+}
+.say{
+    color:  #EAEAEA;
+}
+.call{
+    background-color: #FF3414;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    border: 1px solid transparent;
+    text-transform: capitalize;
+    color: #ffffff;
+    padding: 20px 50px;
+    border-radius: 25px;
+}
+.call:hover{
+    color: #000000;
+    background-color: #ffffff;
+
+}
